@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://second-opinion.se/sitemap.xml
+Sitemap: https://second-opinion.se/sitemap.rss

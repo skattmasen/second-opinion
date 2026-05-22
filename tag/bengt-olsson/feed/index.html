@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Bengt Olsson - Second Opinion</title>
+	<atom:link href="https://second-opinion.se/tag/bengt-olsson/feed/" rel="self" type="application/rss+xml" />
+	<link>https://second-opinion.se</link>
+	<description></description>
+	<lastBuildDate>Mon, 06 May 2024 14:22:28 +0000</lastBuildDate>
+	<language>sv-SE</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.4</generator>
+	<item>
+		<title>Dynamik för vätgaslager på nationell nivå</title>
+		<link>https://second-opinion.se/dynamik-for-vatgaslager-pa-nationell-niva/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dynamik-for-vatgaslager-pa-nationell-niva</link>
+					<comments>https://second-opinion.se/dynamik-for-vatgaslager-pa-nationell-niva/#comments</comments>
+		
+		<dc:creator><![CDATA[Bengt J Olsson]]></dc:creator>
+		<pubDate>Tue, 09 May 2023 09:00:35 +0000</pubDate>
+				<category><![CDATA[Vätgas]]></category>
+		<category><![CDATA[Bengt Olsson]]></category>
+		<guid isPermaLink="false">https://second-opinion.se/?p=11127238</guid>
+
+					<description><![CDATA[<p>Bengt J. Olsson utvärderar i denna artikel olika metoder för att generera den gröna el som behövs för vätgasframställning. Hans slutsats är att el från ett balanserat nationellt elsystem ger den bästa och jämnaste leveransen av vätgas.&#8230;</p>
+<p>The post <a href="https://second-opinion.se/dynamik-for-vatgaslager-pa-nationell-niva/">Dynamik för vätgaslager på nationell nivå</a> first appeared on <a href="https://second-opinion.se">Second Opinion</a>.</p>]]></description>
+										<content:encoded><![CDATA[<h3>Bengt J. Olsson utvärderar i denna artikel olika metoder för att generera den gröna el som behövs för vätgasframställning. Hans slutsats är att el från ett balanserat nationellt elsystem ger den bästa och jämnaste leveransen av vätgas.</h3>
+<p>Sveriges elkonsumtion förväntas växa kraftigt de kommande åren. Framför allt är det industrin som genom omfattande elektrifiering vill växla över från kolbaserade processer till mer klimatvänliga processer. Vätgas är en viktig insatsvara för dessa processer och mängden vätgas som kommer att krävas räknas också växa kraftigt.</p>
+<p>För att vara klimatvänlig måste vätgasen framställas av ”grön” el genom elektrolys av vatten till vätgas och syre. Vätgasen kan användas på olika sätt, till exempel för direktreduktion av järnmalm eller för att skapa e-bränslen. Men gemensamt är att de i mångt och mycket ersätter kol i processerna och därigenom förhindrar koldioxidutsläpp.</p>
+<p>För industrin är det viktigt att den producerade vätgasen kan tillföras dessa processer kontinuerligt. Detta gäller generellt för att maximera kapacitetsutnyttjandet, och att dessa processer i allmänhet inte mår bra av att variera i kapacitet. Om produktionen av vätgas är ojämn i tiden måste den därför lagras i ett buffertlager så att man kan mata ut gasen kontinuerligt. Hur kontinuerligt man kan göra det beror på hur gasen produceras och vilken storlek lagret har. Denna dynamik blir snabbt ganska komplex och måste därför modelleras för att bli begriplig.</p>
+<p>I denna artikel utvärderas olika metoder för att generera den gröna el som behövs för vätgasframställningen. Jämförelsen fokuserar på hur bra de olika lösningarna tekniskt kan generera ett jämt flöde av vätgas till industrins processer. De alternativ som utvärderas är å ena sidan el från det nationella elsystemet, och å andra sidan el från kärnkraft (SMR) respektive vindkraft dedikerad för vätgasframställningen. Det kommer att framgå att el från ett balanserat nationellt elsystem ger den bästa och jämnaste leveransen av vätgas. Av de två dedikerade systemen ger SMR systemet en stabil men ej lika jämn leverans. Ett dedikerat system med vindkraft kommer att få stora utmaningar med att leverera vätgas i ett jämnt flöde till industrin om inte vätgaslagren dimensioneras orimligt stora. Myten om att man skulle kunna göra vätgas av överskottsel som skulle vara ”gratis” utvärderas och avlivas också.</p>
+<h3>SKGS konsumtionsscenario för 2030</h3>
+<p>I en ny rapport från SKGS1<a href="#_edn1" name="_ednref1">[i]</a>, som är en gemensam organisation för Sveriges basnäringar (Skogen, Kemin, Gruvorna och Stålet), pekas på en total konsumtion 2030 på hela 229 TWh, varav 45 TWh är för vätgasproduktion.</p>
+<p>Utgår här från SKGS konsumtionssiffror i våra modeller för framtagning av vätgas. Genom att använda en balansmodell för elsystemet i Sverige kan man relativt enkelt och begripligt skapa sig en bild över hur elsystemet skulle kunna utvecklas. Här används en sådan modell (beskriven till exempel i denna SO-artikel<a href="#_edn1" name="_ednref1">[ii]</a>, men betydligt utvecklad sedan dess<a href="#_edn1" name="_ednref1">[iii]</a>), med olika antaganden om hur elen ska produceras för att möta elbehovet. I modellen balanseras elbehovet mot olika kraftslags produktion. Denna produktion kan vara fast (vind, sol, kärnkraft och här kommer även termisk kraft räknas som mer eller mindre fast). I balansen ingår vidare flexibla kraftslag (vattenkraft) och andra flexibla källor som import och export, konsumtionsflexibilitet och inte minst vätgasflexibilitet.</p>
+<p>Nedan följer en grundmodellering av SKGS 2030 scenario enligt balansmodellen.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-1-Stor.jpg" target="_blank" rel="noopener"><img fetchpriority="high" decoding="async" class="alignnone wp-image-11127260 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-1-Liten.jpg" alt="" width="560" height="347" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-1-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-1-Liten-300x186.jpg 300w" sizes="(max-width: 560px) 100vw, 560px" /></a><br />
+<em>Figur 1: SKGS 2030 scenario med 229 TWh förbrukning. Konsumtion (skär) balanseras av vindkraft (orange), solkraft (ljusgrön), vattenkraft (röd), kärnkraft (svart), termisk kraft (gul), import (cyan), export (brun). Batterilager (grå) är för liten för att synas i denna bild.</em></p>
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}<br />.tg td{border-color:#ffffff;border-style:solid;border-width:0px;font-family:Arial, sans-serif;font-size:14px; overflow:hidden;padding:4px 4px;word-break:normal;}<br />.tg th{border-color:#ffffff;border-style:solid;border-width:0px;font-family:Arial, sans-serif;font-size:14px; font-weight:normal;overflow:hidden;padding:4px 4px;word-break:normal;}<br />.tg-k7hy{background-color:#ffffff;border-color:#ffffff;color:#333333;font-family:Arial, Helvetica, sans-serif !important; font-size:14px;text-align:left;vertical-align:top}<br />.tg-0pky{background-color:#ffffff;border-color:#ffffff;color:#333333;font-family:Arial, Helvetica, sans-serif !important; font-size:14px;text-align:left;vertical-align:top}</style>
+<div class="tg-wrap">
+<table class="tg-wrap">
+<thead>
+<tr>
+<td class="tg-k7hy">Supplied power per year: 239.52 TWh</td>
+<td class="tg-0pky">Def. store in/out cap 2.00 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Consumption per year: 228.93 TWh</td>
+<td class="tg-0pky">Def. store storage cap 4.00 GWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced hydro per year: 70.07 TWh</td>
+<td class="tg-0pky">Curtailed per year 0.85 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced thermal per year: 9.08 TWh</td>
+<td class="tg-0pky">Deficit per year 0.01 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced wind per year: 100.00 TWh</td>
+<td class="tg-0pky">Max shortage: 1.04 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced solar per year: 9.98 TWh</td>
+<td class="tg-0pky">Max overshot: 13.61 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced nuclear per year: 50.39 TWh</td>
+<td class="tg-0pky">Import per year: 5.00 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Nuclear capacity factor: 82.06 %</td>
+<td class="tg-0pky">Export per year: 14.75 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 production per year: 45.02 TWh</td>
+<td class="tg-0pky">Consumption flexibility: 3.00 %</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 delivered per year: 45.00 TWh</td>
+<td class="tg-0pky">Hydrogen flexibility: 20.00 %</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 store size 0.10 TWh</td>
+<td class="tg-0pky">Nominal non-H2 cons. 184.00 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Capacity electrolyzers: 5.70 GW</td>
+<td class="tg-0pky">Real non-H2 cons. 183.91 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Cap. util. electrolyzers: 90.16 %</td>
+<td class="tg-0pky">Flexibility loss: 0.05 %</td>
+</tr>
+</thead>
+</table>
+</div>
+<p>Finns mycket att säga om detta scenario men helt kort fås en total förbrukning på 229 TWh som servas av 100 TWh vindkraft, 10 TWh solkraft, 70 TWh vattenkraft (varav några TWh är import från Norge), 9 TWh bio/värmekraft och slutligen drygt 50 TWh kärnkraft. Utbyggnaden av produktionen har alltså gjorts enbart med vind och solkraft, övriga är på samma nivåer som idag.</p>
+<p>Import ligger på ungefär samma nivå som idag. Exporten, även om den är lägre än idag är fortfarande betydande med ca 15 TWh.</p>
+<p>Effektbalansen upprätthålls vid underskottssituationer med, förutom import, konsumtionsflex (3% eller ca 750 MW), vätgasflex (20% eller drygt 1 GW) samt under kortare perioder 2 GW batterilager. Som kan ses räcker detta nästan, finns fortfarande något tillfälle med 1 GW underskott under några timmar. I realiteten skulle denna antagligen täckas genom att ge avkall på den begränsade vätgasflexen och flexa ner ytterligare 20%. Under dessa timmar skulle industrin garanteras ca 3.4 GW vätgas mot 4.5 GW vid normala 20% flex, vilket troligen är en acceptabel kostnad. Notera att modellen, med sinusform både på års och dygnsvariation hos konsumtionen, underskattar kortare behovstoppar och dalar.</p>
+<p>Här har antagits en importkapacitet på 10 GW som kan bidra med extra kraft vid underskott. Detta är ju inte alls självklart, och tillsammans med momentana konsumtionstoppar blir risken stor att effektbristen blir betydligt större.</p>
+<p>Endast 0.85 TWh ”vaskas”. Detta förutsätter ju att verkligen så mycket som 15 TWh kan exporteras. Även här används 10 GW som exportkapacitet.</p>
+<p>Generellt kan sägas att vädermönstret från 2020/2021 uppvisade en ovanligt svag vind runt årsskiftet när också konsumtionen är som störst vilket givetvis är ett lite besvärligt fall. Dessutom har den framslumpade kärnkraften ett antal reaktorer som står stilla samma tid och spär på besvärligheterna. Detta kommer avspegla sig i vätgasproduktionen som kommer att framgå.</p>
+<h3>Dynamik för vätgasproduktion</h3>
+<p>I vår modell så produceras vätgas kontinuerligt, genom att använda el som vilken annan applikation som helst. Produktionen ligger då inom ”konsumtionsprofilen”. Det vill säga, för elsystemet gör det ingen skillnad att det är vätgas som produceras eller om det är annan förbrukning, det är den totala förbrukningen på 229 TWh som skall tillgodoses av elsystemet.</p>
+<p>Eftersom vätgasproduktionen betraktas som vanlig konsumtion följer att priset för el till vätgasproduktionen blir i stort sett detsamma som för annan konsumtion.</p>
+<p>Det finns dock en skillnad mot annan konsumtion: Vätgasproduktion har större flexibilitet än annan konsumtion. I modellen antas att vanlig konsumtion kan flexa ner 3% (dvs 3% av den effekt som vanlig konsumtion har för tillfället), medan vätgasproduktion kan flexa ner 20% av sin normala konsumtion som i det här fallet är 5.7 GW (kapacitet hos elektrolysörerna). 20% av 5.7 är ungefär 1.1 GW. Detta skulle kunna avspegla sig i en kostnadsreduktion för elen.</p>
+<p>Varför har just 20% flex valts och inte till exempel 100% flex? Jo därför att det finns ett krav att leverera vätgas i jämn takt till industrin. Med 20% flex kan i varje timme garanteras leverans på åtminstone 4.6 GW av de 5.7 GW som nominellt produceras. Detta vare sig det finns vätgas i lagret eller inte, vilket är viktigt och underlättar kraven på stora lager. Men det är också troligt att man under korta perioder kommer att flexa ner betydligt mer (speciellt om det finns vätgas i lagret) om det krävs för att undvika en roterande bortkoppling av konsumenter.</p>
+<p>I SKGS modellen ovan har antagits en lagerstorlek på 100 GWh, motsvarande de lagerstorlekar som LKAB talar om för sin direktreduktion av järnmalm. Med 5.7 GW elektrolysörer fås 45 TWh produktion per år med en 90% kapacitetsutnyttjande av elektrolysörerna.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-2-Stor.jpg" target="_blank" rel="noopener"><img decoding="async" class="alignnone wp-image-11127265 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-2-Liten.jpg" alt="" width="560" height="350" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-2-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-2-Liten-300x188.jpg 300w" sizes="(max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 2. Lagerfyllnad (röd) i GWh och uttag av vätgas (orange) i GW</em></p>
+<p>Ett kontinuerligt uttag om 5.1 GW (motsvarande 45 TWh på årsbasis) fås nästan hela tiden. Bara några timmar under 2:a Februari är leveransen något lägre på grund av tomt lager och nerflexad produktion.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-3-Stor.jpg" target="_blank" rel="noopener"><img decoding="async" class="alignnone wp-image-11127268 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-3-Liten.jpg" alt="" width="560" height="384" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-3-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-3-Liten-300x206.jpg 300w" sizes="(max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 3. Uppförstoring av 2:a Februari då vätgaslagret går tomt. Utleveransen är 4.5 GW mot normalt 5.1 GW under några timmar.</em></p>
+<p>En synnerligen stabil vätgasproduktion erhålls alltså, trots ganska svåra förhållanden för produktion (låg vind, kärnkraftsbortfall).</p>
+<p>Med den här stabila eltillförseln minskar kravet på lagrets storlek. Om lagrets storlek i simuleringen ändras från 100 GWh till 16 GWh så kommer vätgasuttaget bara att minska marginellt, från 45 TWh till 44.76 TWh eller en minskning med en halv procent. Härav vikten av kontinuerlig elförsörjning för vätgasproduktion.</p>
+<h3>Myten om ”gratis el” för vätgasproduktion</h3>
+<p>I exemplet ovan har antagits att ”vanlig” el används för framställning av vätgas. Men många förespråkare av i synnerhet vind och solkraft menar på att överskottsel kan användas för produktion av vätgas, dvs el som inte används för annan konsumtion. Detta är tyvärr feltänkt på två sätt. För det första så är denna överskottsel inte ”gratis” utan den skulle annars användas för export, så den elen har en alternativkostnad.</p>
+<p>För det andra så är mängden vätgas man kan få fram på detta sätt minimal i förhållande till behovet och investeringen av elektrolysörer. För att se detta låt oss återigen titta på SKGS 2030 scenario. I detta fall antas att elsystemet enbart ska tillföra energi för konsumtion som inte är vätgasproduktion (alltså här 184 TWh) och sen produceras vätgas av överskottsenergi i vind/solkraftstoppar. Elektrolysörer arbetar alltså här ovanför konsumtionsprofilen. Nu balanseras systemet om för 184 TWh konsumtion isf 229 TWh. För att göra detta dras vind/solkraft ned till 47.5 respektive 5 TWh (dvs totalt 57.5 TWh dras bort från produktionen), men övriga kraftkällor ligger kvar. Samma 5.7 GW elektrolysörer används för att här bara utnyttja överskottsenergi.</p>
+<p>Följande elsystem erhålls då:</p>
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}<br />.tg td{border-color:#ffffff;border-style:solid;border-width:0px;font-family:Arial, sans-serif;font-size:14px; overflow:hidden;padding:4px 4px;word-break:normal;}<br />.tg th{border-color:#ffffff;border-style:solid;border-width:0px;font-family:Arial, sans-serif;font-size:14px; font-weight:normal;overflow:hidden;padding:4px 4px;word-break:normal;}<br />.tg-k7hy{background-color:#ffffff;border-color:#ffffff;color:#333333;font-family:Arial, Helvetica, sans-serif !important; font-size:14px;text-align:left;vertical-align:top}<br />.tg-0pky{background-color:#ffffff;border-color:#ffffff;color:#333333;font-family:Arial, Helvetica, sans-serif !important; font-size:14px;text-align:left;vertical-align:top}</style>
+<div class="tg-wrap">
+<table class="tg-wrap">
+<thead>
+<tr>
+<td class="tg-k7hy">Supplied power per year: 181.93 TWh</td>
+<td class="tg-0pky">Def. store in/out cap: 2.00 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Consumption per year: 185.17 TWh</td>
+<td class="tg-0pky">Def. store storage cap: 4.00 GWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced hydro per year: 69.96 TWh</td>
+<td class="tg-0pky">Curtailed per year: 0.00 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced thermal per year: 9.08 TWh</td>
+<td class="tg-0pky">Deficit per year: 0.00 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced wind per year: 47.50 TWh</td>
+<td class="tg-0pky">Max shortage: 0.00 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced solar per year: 4.99 TWh</td>
+<td class="tg-0pky">Max overshot: 0.00 GW</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Produced nuclear per year: 50.39 TWh</td>
+<td class="tg-0pky">Import per year: 3.26 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Nuclear capacity factor: 82.06 %</td>
+<td class="tg-0pky">Export per year: 0.01 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 production per year: 1.15 TWh</td>
+<td class="tg-0pky">Consumption flexibility: 3.00 %</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 delivered per year: 1.18 TWh</td>
+<td class="tg-0pky">Hydrogen flexibility: 20.00 %</td>
+</tr>
+<tr>
+<td class="tg-k7hy">H2 store size: 0.10 TWh</td>
+<td class="tg-0pky">Nominal non-H2 cons. 184.00 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Capacity electrolyzers: 5.70 GW</td>
+<td class="tg-0pky">Real non-H2 cons. 184.02 TWh</td>
+</tr>
+<tr>
+<td class="tg-k7hy">Cap. util. electrolyzers: 2.31 %</td>
+<td class="tg-0pky">Flexibility loss: -0.01 %</td>
+</tr>
+</thead>
+</table>
+</div>
+<p>Förutom vind och solkraft produceras samma kraft som i det förra systemet. Systemet uppför sig bra utan under eller överskott. Men med vätgasproduktion bara från effekt som ligger över konsumtionsprofilen fås en total vätgasproduktionen på endast 1.15 TWh! Som dessutom levereras mycket oregelbundet i mindre burstar.</p>
+<p><a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-4-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127270 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-4-Liten.jpg" alt="" width="560" height="108" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-4-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-4-Liten-300x58.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 4. Leverans av vätgas producerad från krafttoppar i 184 TWh elsystemet</em></p>
+<p>Dessa 1.15 TWh skulle fullt ut ha exporterats om de inte använts för vätgasproduktion, så det är inte frågan om gratisenergi heller. För SKGS scenariot kan nog denna metod avskrivas för att producera vätgas, även om elen vore något billigare i detta fall.</p>
+<h3>Separat elnät för vätgasproduktion</h3>
+<p>Här utgås från att det reguljära elnätet är som i det senare scenariot, dvs för 184 TWh utan vätgasproduktion. Till detta byggs ett separat elnät för att enbart producera 45 TWh vätgas. Detta görs med följande två alternativ:</p>
+<p>1. Med kärnkraft (SMR)<br />
+2. Med vindkraft</p>
+<p>I alternativ 2 används endast vindkraft för enkelhetens skull, en kombination av vind och solkraft skulle också kunna användas men detta skulle inte ändra resultaten signifikant. Det är också tänkbart att dessa separata elnät skulle byggas i Norrland där vindkraft förmodligen är mer användbart än solkraft.</p>
+<p>Notera att dessa alternativ är endast principiella, i verkligheten skulle ovanstående system kopplas ihop med det gemensamma elnätet på ett eller annat sätt. (Till exempel för att sälja överskottsel från vindkraft då lagret går fullt).</p>
+<h3>45 TWh med kärnkraft</h3>
+<p>I fallet vätgasproduktion med 45 TWh kärnkraft modelleras elsystemet med 19 SMR kraftverk om vardera 300 MW med en 90% kapacitetsfaktor =&gt; 45 TWh el per år. Maxeffekten blir 19 x 0.3 = 5.7 GW och det är också elektrolyseffekten som används.</p>
+<p>Tillgänglighet för dessa SMRer simuleras med en Markov process och slumpas ut tills nära 90% kapacitetsfaktor erhålls. I denna simulering är max 5 SMRer nere samtidigt vilket ger ett maximalt produktionsbortfall på 1.5 GW. Om det är acceptabelt med en variation i storleksordning 1.5 – 2 GW (ger då 3.7 GW i minimiproduktion) så behövs alltså inget lager, produktionen är redan en relativt jämn.</p>
+<p>Om man önskar en jämnare utleverans av vätgas än i figuren nedan kommer dock förhållandevis stora lager behövas för att få en nämnvärd förbättring av jämnheten.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-5-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127274 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-5-Liten.jpg" alt="" width="560" height="353" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-5-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-5-Liten-300x189.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 5. Leverans av 45 TWh vätgas per år producerad med 19 x SMR om vardera 300 MW. Vätgasen levereras direkt utan lager.</em></p>
+<p>Intressant med detta alternativ att verkningsgraden för vätgasproduktion sannolikt också är högre då man kan ta till vara både på el och värme från SMRerna.</p>
+<h3>45 TWh med vindkraft</h3>
+<p>I detta alternativ användes 45 TWh vindkraft för att framställa vätgasen. Samma vindkraftstatistik som i de tidigare modellerna används, men skalas här ned till att generera 45 TWh på årsbasis. Statistiken för både vind och solkraft är från ENTSO-E för Danmark 2020–2021. Danmark har valts för att de redan har en mix av land och havsvindkraft, samt att de har statistik för solkraft, denna finns inte med i den svenska statistiken ännu. Tidigare modeller har använt svensk vindkraftstatistik för 2020–2021 och de har gett snarlika resultat, så det är ganska egalt vilken vindstatistik man väljer. Dels är vindsystemen stora och därför ger snarlika resultat, dels är det ändå bara ett av många vindutfall som studeras här.</p>
+<p>Elproduktion med bara vind ser alltså ut så här:<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-6-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127277 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-6-Liten.jpg" alt="" width="560" height="350" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-6-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-6-Liten-300x188.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 6: Vindkraftsproduktion som genererar 45 TWh årligen. 15 GW elektrolysörer gör att nästan all el konsumeras, några få orangea toppar kan ses över 15 GW.</em></p>
+<p>Här används 15 GW elektrolysörer för att ta hand om i stort sett all el som produceras. Det betyder att kapacitetsfaktorn för elektrolysörerna blir densamma som för vindkraften själv, här 34%. (Detta var också fallet för SMR alternativet, fast där låg den faktorn på ca 90%).</p>
+<p>Med variabiliteten i vindkraftsproduktion, i stort sett från 0 – 15 GW, blir lagerhanteringen extremt viktig. I den tidigare hänvisade artikeln visades det på orimligt stora lager för att få en jämn utleverans av gas. Det gäller fortfarande för en helt jämn vätgasleverans ut som kan ses i följande graf.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-7-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127280 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-7-Liten.jpg" alt="" width="560" height="346" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-7-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-7-Liten-300x185.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 7: Ett lager på ca 9 TWh krävs för utleverans av en perfekt 5.1 GW gasström för 45 TWh vindkraftsystemet.</em></p>
+<p>Detta är inte rimligt på något vis för Sverige åtminstone. Men om lagrets storlek begränsas till 100 GWh så fås dels en lägre totalproduktion, ca 36 TWh i stället för 45 TWh, dels en väldigt ojämn leverans. Nedan följer en uppförstoring av januari med utleveranser mellan max 5.1 GW och ner till i stort sett 0 GW. Detta beror på att när lagret är tomt är det bara den direkta vätgasproduktionen, som är lika stor som vindkraftsproduktionen, som kan levereras. Och den kan vara godtyckligt liten beroende på vindstyrkan. Först när vindkraften producerar mer än 5.1 GW börjar lagren fyllas. Blåser det för mycket fylls lagret snabbt till 100 GWh och överskottsel vaskas i den här modellen, med resultatet att en lägre totalvolym av gas kan genereras (här 36 TWh per år).<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-8-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127283 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-8-Liten.jpg" alt="" width="560" height="400" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-8-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-8-Liten-300x214.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 8: Uppförstoring av vätgasleverans från ett 100 GWh stort lager för Januari 2021.</em></p>
+<h3>Anpassat uttag från lagret</h3>
+<p>Genom att ge avkall på utleveransens jämnhet kan lagerstorleken fås ned utan att vätgas förloras. Detta kan göras genom att man varierar hur mycket man levererar ut som en funktion av hur mycket som kommer in i lagret. Dvs om mer gas kommer in får man tillfälligtvis också mata ut mer gas och på så sätt hålla ner lagernivån.</p>
+<p>Tekniskt kan detta åstadkommas genom att ”lågpassfiltrera” inkommande gasmängd. För att få ner lagerstorleken från 9 TWh till 100 GWh (utan att förlora vätgas) behöver man filtrera men en tidskonstant på ungefär 10 timmar. Dock blir variationen då ca 0 – 13 GW (se Figur 9) vilket är en liten skillnad mot att leverera gasen direkt med variation 0 – 15 GW. Detta visar på svårigheterna med att utjämna variabel vätgasproduktion.</p>
+<p><a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-9-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127286 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-9-Liten.jpg" alt="" width="560" height="348" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-9-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-9-Liten-300x186.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 9: En låg tidskonstant ger ett ”följsamt” uttag och därigenom ett mindre lagerbehov, men på bekostnad av en mer ojämn utleverans av vätgas.</em></p>
+<p>Om det antas att det går att specificera en nedre gräns för det varierande vätgasuttaget, till exempel 3 GW, så att alltid åtminstone detta uttag kan garanteras, behöves en tidskonstant på 500 timmar för filtret och en lagerfyllnad och utleverans enligt nedan erhålls.<br />
+<a href="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-10-Stor.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="alignnone wp-image-11127289 size-full" src="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-10-Liten.jpg" alt="" width="560" height="346" srcset="https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-10-Liten.jpg 560w, https://second-opinion.se/wp-content/uploads/2015/01/Vatgas-Dynamic-Bild-10-Liten-300x185.jpg 300w" sizes="auto, (max-width: 560px) 100vw, 560px" /></a></p>
+<p><em>Figur 10: Samma simulering fast nu med ett trögare filter på 500 timmar. OBS att uttaget här mäts i MW i stället för GW.</em></p>
+<p>Här har målet om att alltid leverera minst 3 GW uppnåtts, med en variation på ca 6 GW, men för att åstadkomma detta så behövs fortfarande ett lager med en storlek på ca 3 TWh eller 30 LRC förråd om 100 GWh styck.</p>
+<p>För vindkraftproducerad vätgas ställs vi alltså inför ett val, antingen jämn leverans av vätgas och då kommer gigantiska vätgaslager behövas, eller så får industrin anpassa sina processer för intermittent tillgång till vätgas. Detta är till syvende och sist en kostnadsfråga där prislapparna för de båda valen är okända men utan tvivel mycket höga. Slutsatsen här blir i alla fall att vätgas producerad från enbart vindkraft inte kommer att kunna tillgodose industrins behov av kontinuerligt tillförd vätgas utan att ha orimligt stora vätgaslager.</p>
+<h3>Slutsatser</h3>
+<p>Utgående från ett nytt konsumtionsscenario från SKGS för 2030, har 4 sätt att producera de 45 TWh vätgas som ingår i deras scenario studerats.</p>
+<p>1. Från en balanserad elmix i vårt gemensamma elsystem där vätgasproduktionen betraktas som vilken konsumtion som helst (fast med möjlighet till högre flexibilitet än för annan konsumtion). Detta ger en stabil vätgasproduktion med endast behov av smärre buffertlager. Vätgasproducenten betalar enligt ”vanlig” elpristaxa.</p>
+<p>2. Från överskottseffekt i elsystem som är dimensionerat för att serva en normal konsumtion (dvs utan vätgasproduktion) på 184 TWh enligt SKGS scenario. Överskottet i detta system mäktar endast med att producera 1.15 TWh vätgas, så detta alternativ går helt bort.</p>
+<p>3. Som alternativ 2 fast med ett separat elsystem bestående av 19 SMR kraftstationer om 300 MW styck. Dessa levererar 45 TWh utan behov av lager men med en variation på ca 1-2 GW beroende på hur många SMR som samtidigt är otillgängliga. Samma höga (här 90%) kapacitetsfaktor på både SMR och elektrolysörer.</p>
+<p>4. Som alternativ 3 fast med 45 TWh från vindkraft. I detta alternativ får man problem med leveranssäkerheten. Det går inte att garantera en undre gräns för vätgasleverans utan att ha orimligt stora vätgaslager.</p>
+<p>Det är tydligt att det nationella elsystemet, med sina balansmekanismer, ger den bästa leveransen av vätgas. Detta alternativ torde också ha det högsta elpriset rent logiskt. Alt 4 med bara vindkraft är det klart billigaste alternativet men klarar inte att leverera vätgasen i den jämna takt som industrin behöver. Alternativ 3 är ju ett osäkert kort för 2030 då det inte är klart hur SMR kraft kommer att utvecklas i detta tidsperspektiv.</p>
+<p>Generellt blir slutsatsen att fortsätta att bygga ut det nationella elsystemet och se till att det ger en tillräckligt stor leveranssäkerhet. Fram till 2030 ser det ut att fungera med mer vind och solkraft, men tydliga tecken ses också på effektbrist och importberoende redan då i detta simulerade system. Därför är ju SMR synnerligen välkommet för att staga upp det framtida systemet, som då kan bli en optimal mix av både planerbara och förnybara fossilfria kraftslag.</p>
+<p><span style="color: #808080;"><a href="#_ednref1" name="_edn1">[i]</a> <a href="https://www.skgs.org/rapport-industrins-elbehov-till-2030/">https://www.skgs.org/rapport-industrins-elbehov-till-2030/</a></span><br />
+<a href="#_ednref1" name="_edn1">[ii]</a> <a href="https://second-opinion.se/orimligt-stora-lager-vatgas-for-att-jamna-ut/" target="_blank" rel="noopener"><span style="color: #808080;">https://second-opinion.se/orimligt-stora-lager-vatgas-for-att-jamna-ut/</span></a><br />
+<a href="#_ednref1" name="_edn1">[iii]</a> <span style="color: #808080;"><a style="color: #808080;" href="https://adelsfors.se/2023/04/12/power-to-products-scenario-for-finland-2035/" target="_blank" rel="noopener">https://adelsfors.se/2023/04/12/power-to-products-scenario-for-finland-2035/</a></span></p><p>The post <a href="https://second-opinion.se/dynamik-for-vatgaslager-pa-nationell-niva/">Dynamik för vätgaslager på nationell nivå</a> first appeared on <a href="https://second-opinion.se">Second Opinion</a>.</p>]]></content:encoded>
+					
+					<wfw:commentRss>https://second-opinion.se/dynamik-for-vatgaslager-pa-nationell-niva/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
